@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="../WorldMountains.Application/WorldMountains.Application.csproj" />
+  <Project Path="../WorldMountains.Domain/WorldMountains.Domain.csproj" />
+  <Project Path="../WorldMountains.Infrastructure/WorldMountains.Infrastructure.csproj" />
   <Project Path="WorldMountains.csproj" />
 </Solution>
